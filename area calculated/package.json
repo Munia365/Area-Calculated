@@ -1,0 +1,27 @@
+{
+  "name": "folder1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run tailwind\" \"npm run express\" \"npm run live\"",
+    "tailwind": "tailwindcss -i ./public/css/input.css -o ./public/css/output.css --watch",
+    "express": "nodemon server.js",
+    "live": "browser-sync start --config bs-config.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "browser-sync": "^3.0.4",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.14",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17"
+  }
+}

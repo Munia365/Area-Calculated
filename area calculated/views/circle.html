@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Circle Area</title>
+  <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+
+<body >
+
+  <div >
+    <div>
+
+      <h1 >
+        Circle Area Calculator
+      </h1>
+
+      <!-- FORM (POST) -->
+      <form action="/circle-result" method="POST" >
+
+        <div>
+          <label >
+            Enter Radius
+          </label>
+          <input
+            type="number"
+            name="radius"
+            required
+            min="0"
+            step="any"
+            placeholder="Enter radius..."
+            
+          >
+        </div>
+
+        <button
+          type="submit"
+        >
+          Calculate Area
+        </button>
+      </form>
+
+      <div >
+        <a href="/" >
+          ← Back to Home
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

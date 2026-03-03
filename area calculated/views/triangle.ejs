@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Triangle Area</title>
+  <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+
+<body >
+
+  <div>
+    <div>
+
+      <h1>
+        Triangle Area Calculator
+      </h1>
+
+      <!-- FORM (POST) -->
+      <form action="/triangle-result" method="POST" >
+
+        <div>
+          <label >
+            Enter Base
+          </label>
+          <input
+            type="number"
+            name="base"
+            required
+            min="0"
+            step="any"
+            placeholder="Enter base..."
+            
+          >
+        </div>
+
+        <div>
+          <label >
+            Enter Height
+          </label>
+          <input
+            type="number"
+            name="height"
+            required
+            min="0"
+            step="any"
+            placeholder="Enter height..."
+          >
+        </div>
+
+        <button
+          type="submit"
+        >
+          Calculate Area
+        </button>
+      </form>
+
+      <div >
+        <a href="/" >
+          ← Back to Home
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
